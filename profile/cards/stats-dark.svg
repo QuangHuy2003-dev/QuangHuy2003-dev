@@ -49,11 +49,7 @@
   <rect class="card-bg" x="1" y="1" width="628" height="338" rx="18"/>
   
     <text x="34" y="40" font-size="13" font-weight="700" letter-spacing="1.5" class="text-acc">STATS // ACTIVITY</text>
-    <g transform="translate(496, 22)">
-    <rect width="102" height="22" rx="6" fill="#161B22" stroke="#21262D" stroke-width="1"/>
-    <circle cx="12" cy="11" r="3" fill="#39D353"/>
-    <text x="21" y="15" font-size="10.5" font-weight="400" class="text-sec">Sample data</text>
-  </g>
+    
     <line x1="34" y1="56" x2="596" y2="56" stroke="#21262D" stroke-width="1"/>
     <line x1="34" y1="278" x2="596" y2="278" stroke="#21262D" stroke-width="1.2"/>
     
@@ -66,41 +62,32 @@
 <rect class="st-blk" x="56" y="136" width="54" height="16" rx="4" fill="#26A641" style="animation-delay:0.63s"/>
 <rect class="st-blk" x="56" y="116" width="54" height="16" rx="4" fill="#26A641" style="animation-delay:0.71s"/>
 <rect class="st-blk" x="56" y="96" width="54" height="16" rx="4" fill="#39D353" style="animation-delay:0.79s"/>
-        <text class="st-num text-main" x="83" y="86" text-anchor="middle" font-size="17" font-weight="700" style="animation-delay:0.97s">184</text>
+        <text class="st-num text-main" x="83" y="86" text-anchor="middle" font-size="17" font-weight="700" style="animation-delay:0.97s">38</text>
         <text x="83" y="302" text-anchor="middle" font-size="13" font-weight="400" class="text-sec">Commits</text>
       
 
         <rect class="st-blk" x="160" y="256" width="54" height="16" rx="4" fill="#0E4429" style="animation-delay:0.29s"/>
-<rect class="st-blk" x="160" y="236" width="54" height="16" rx="4" fill="#0E4429" style="animation-delay:0.37s"/>
-<rect class="st-blk" x="160" y="216" width="54" height="16" rx="4" fill="#006D32" style="animation-delay:0.45s"/>
-<rect class="st-blk" x="160" y="196" width="54" height="16" rx="4" fill="#26A641" style="animation-delay:0.53s"/>
-<rect class="st-blk" x="160" y="176" width="54" height="16" rx="4" fill="#39D353" style="animation-delay:0.61s"/>
-        <text class="st-num text-main" x="187" y="166" text-anchor="middle" font-size="17" font-weight="700" style="animation-delay:0.79s">14</text>
+        <text class="st-num text-main" x="187" y="246" text-anchor="middle" font-size="17" font-weight="700" style="animation-delay:0.47s">0</text>
         <text x="187" y="302" text-anchor="middle" font-size="13" font-weight="400" class="text-sec">PRs</text>
       
 
         <rect class="st-blk" x="264" y="256" width="54" height="16" rx="4" fill="#0E4429" style="animation-delay:0.43s"/>
-<rect class="st-blk" x="264" y="236" width="54" height="16" rx="4" fill="#006D32" style="animation-delay:0.51s"/>
-<rect class="st-blk" x="264" y="216" width="54" height="16" rx="4" fill="#26A641" style="animation-delay:0.59s"/>
-<rect class="st-blk" x="264" y="196" width="54" height="16" rx="4" fill="#39D353" style="animation-delay:0.67s"/>
-        <text class="st-num text-main" x="291" y="186" text-anchor="middle" font-size="17" font-weight="700" style="animation-delay:0.85s">9</text>
+        <text class="st-num text-main" x="291" y="246" text-anchor="middle" font-size="17" font-weight="700" style="animation-delay:0.61s">0</text>
         <text x="291" y="302" text-anchor="middle" font-size="13" font-weight="400" class="text-sec">Issues</text>
       
 
         <rect class="st-blk" x="368" y="256" width="54" height="16" rx="4" fill="#0E4429" style="animation-delay:0.57s"/>
-<rect class="st-blk" x="368" y="236" width="54" height="16" rx="4" fill="#006D32" style="animation-delay:0.65s"/>
-<rect class="st-blk" x="368" y="216" width="54" height="16" rx="4" fill="#26A641" style="animation-delay:0.73s"/>
-<rect class="st-blk" x="368" y="196" width="54" height="16" rx="4" fill="#39D353" style="animation-delay:0.81s"/>
-        <text class="st-num text-main" x="395" y="186" text-anchor="middle" font-size="17" font-weight="700" style="animation-delay:0.99s">12</text>
+        <text class="st-num text-main" x="395" y="246" text-anchor="middle" font-size="17" font-weight="700" style="animation-delay:0.75s">0</text>
         <text x="395" y="302" text-anchor="middle" font-size="13" font-weight="400" class="text-sec">Stars</text>
       
 
         <rect class="st-blk" x="472" y="256" width="54" height="16" rx="4" fill="#0E4429" style="animation-delay:0.71s"/>
 <rect class="st-blk" x="472" y="236" width="54" height="16" rx="4" fill="#0E4429" style="animation-delay:0.79s"/>
 <rect class="st-blk" x="472" y="216" width="54" height="16" rx="4" fill="#006D32" style="animation-delay:0.87s"/>
-<rect class="st-blk" x="472" y="196" width="54" height="16" rx="4" fill="#26A641" style="animation-delay:0.95s"/>
-<rect class="st-blk" x="472" y="176" width="54" height="16" rx="4" fill="#39D353" style="animation-delay:1.03s"/>
-        <text class="st-num text-main" x="499" y="166" text-anchor="middle" font-size="17" font-weight="700" style="animation-delay:1.21s">15</text>
+<rect class="st-blk" x="472" y="196" width="54" height="16" rx="4" fill="#006D32" style="animation-delay:0.95s"/>
+<rect class="st-blk" x="472" y="176" width="54" height="16" rx="4" fill="#26A641" style="animation-delay:1.03s"/>
+<rect class="st-blk" x="472" y="156" width="54" height="16" rx="4" fill="#39D353" style="animation-delay:1.11s"/>
+        <text class="st-num text-main" x="499" y="146" text-anchor="middle" font-size="17" font-weight="700" style="animation-delay:1.29s">11</text>
         <text x="499" y="302" text-anchor="middle" font-size="13" font-weight="400" class="text-sec">Repos</text>
       
   
