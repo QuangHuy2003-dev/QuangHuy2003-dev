@@ -1,0 +1,122 @@
+{
+  "username": "QuangHuy2003-dev",
+  "headerName": "QUANGHUY",
+  "role": "Developer · Web & macOS Apps",
+  "location": "Hanoi, Vietnam",
+  "avatar": {
+    "path": "profile/avatar.jpg",
+    "fallbackMode": "identicon"
+  },
+  "about": [
+    {
+      "date": "today",
+      "message": "feat: building macOS utilities & full-stack web apps"
+    },
+    {
+      "date": "this week",
+      "message": "chore: exploring AI audio workflows & SwiftUI polish"
+    },
+    {
+      "date": "last month",
+      "message": "ship: released NotchIsland, LumiTask & Audio Web AI"
+    },
+    {
+      "date": "2023",
+      "message": "init: started software engineering in Hanoi, Vietnam"
+    }
+  ],
+  "stack": [
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "Swift", "slug": "swift" },
+    { "name": "Python", "slug": "python" },
+    { "name": "React", "slug": "react" },
+    { "name": "Vite", "slug": "vite" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "Tailwind", "slug": "tailwindcss" },
+    { "name": "HTML5", "slug": "html5" },
+    { "name": "CSS3", "slug": "css" },
+    { "name": "Git", "slug": "git" },
+    { "name": "GitHub", "slug": "github" },
+    { "name": "macOS", "slug": "apple" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "PostgreSQL", "slug": "postgresql" },
+    { "name": "Next.js", "slug": "nextdotjs" }
+  ],
+  "projects": [
+    {
+      "name": "NotchIsland",
+      "url": "https://github.com/QuangHuy2003-dev/NotchIsland",
+      "description": "Native macOS utility bringing interactive controls to the notch.",
+      "language": "Swift",
+      "tags": ["macOS", "Swift", "Native"]
+    },
+    {
+      "name": "LumiTask",
+      "url": "https://github.com/QuangHuy2003-dev/LumiTask",
+      "description": "Clean task management and productivity web application.",
+      "language": "TypeScript",
+      "tags": ["TypeScript", "Web App", "UI"]
+    },
+    {
+      "name": "audio_web_ai",
+      "url": "https://github.com/QuangHuy2003-dev/audio_web_ai",
+      "description": "AI-powered audio processing experience right in the browser.",
+      "language": "TypeScript",
+      "tags": ["TypeScript", "AI", "Audio"]
+    },
+    {
+      "name": "react-vite-jobhunter",
+      "url": "https://github.com/QuangHuy2003-dev/react-vite-jobhunter",
+      "description": "Modern React + Vite frontend interface for the Jobhunter platform.",
+      "language": "TypeScript",
+      "tags": ["React", "Vite", "Frontend"]
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "handle": "@QuangHuy2003-dev",
+      "url": "https://github.com/QuangHuy2003-dev",
+      "slug": "github"
+    },
+    {
+      "name": "Projects",
+      "handle": "15+ repos",
+      "url": "https://github.com/QuangHuy2003-dev?tab=repositories",
+      "slug": "git"
+    },
+    {
+      "name": "LinkedIn",
+      "handle": "Connect",
+      "url": "https://linkedin.com",
+      "slug": "linkedin"
+    },
+    {
+      "name": "Email",
+      "handle": "Say hello",
+      "url": "mailto:quanghuy2003.dev@gmail.com",
+      "slug": "mail"
+    }
+  ],
+  "themes": {
+    "light": {
+      "card": "#F6FAF7",
+      "surface": "#EDF5F0",
+      "border": "#D0E4D6",
+      "text": "#1F2328",
+      "secondary": "#59636E",
+      "accent": "#2DA44E",
+      "squares": ["#EBEDF0", "#9BE9A8", "#40C463", "#30A14E", "#216E39"]
+    },
+    "dark": {
+      "card": "#0D1117",
+      "surface": "#161B22",
+      "border": "#21262D",
+      "text": "#E6EDF3",
+      "secondary": "#8B949E",
+      "accent": "#39D353",
+      "squares": ["#161B22", "#0E4429", "#006D32", "#26A641", "#39D353"]
+    }
+  }
+}
