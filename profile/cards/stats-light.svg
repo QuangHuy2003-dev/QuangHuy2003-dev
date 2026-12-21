@@ -62,7 +62,7 @@
 <rect class="st-blk" x="56" y="136" width="54" height="16" rx="4" fill="#30A14E" style="animation-delay:0.63s"/>
 <rect class="st-blk" x="56" y="116" width="54" height="16" rx="4" fill="#30A14E" style="animation-delay:0.71s"/>
 <rect class="st-blk" x="56" y="96" width="54" height="16" rx="4" fill="#216E39" style="animation-delay:0.79s"/>
-        <text class="st-num text-main" x="83" y="86" text-anchor="middle" font-size="17" font-weight="700" style="animation-delay:0.97s">38</text>
+        <text class="st-num text-main" x="83" y="86" text-anchor="middle" font-size="17" font-weight="700" style="animation-delay:0.97s">39</text>
         <text x="83" y="302" text-anchor="middle" font-size="13" font-weight="400" class="text-sec">Commits</text>
       
 
