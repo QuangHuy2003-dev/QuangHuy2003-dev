@@ -412,6 +412,7 @@
 <rect class="str-sq" x="894" y="184" width="13" height="13" rx="3" fill="#161B22" style="animation-delay:0.87s"/>
 <rect class="str-sq" x="911" y="82" width="13" height="13" rx="3" fill="#0E4429" style="animation-delay:0.88s"/>
 <rect class="str-sq" x="911" y="99" width="13" height="13" rx="3" fill="#0E4429" style="animation-delay:0.88s"/>
+<rect class="str-sq" x="911" y="116" width="13" height="13" rx="3" fill="#161B22" style="animation-delay:0.88s"/>
     <text x="44" y="230" font-size="11.5" class="text-sec">Less</text>
     <rect x="90" y="220" width="12" height="12" rx="3" fill="#161B22"/><rect x="106" y="220" width="12" height="12" rx="3" fill="#0E4429"/><rect x="122" y="220" width="12" height="12" rx="3" fill="#006D32"/><rect x="138" y="220" width="12" height="12" rx="3" fill="#26A641"/><rect x="154" y="220" width="12" height="12" rx="3" fill="#39D353"/>
     <text x="176" y="230" font-size="11.5" class="text-sec">More</text>
