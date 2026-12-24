@@ -414,6 +414,7 @@
 <rect class="str-sq" x="911" y="99" width="13" height="13" rx="3" fill="#9BE9A8" style="animation-delay:0.88s"/>
 <rect class="str-sq" x="911" y="116" width="13" height="13" rx="3" fill="#EBEDF0" style="animation-delay:0.88s"/>
 <rect class="str-sq" x="911" y="133" width="13" height="13" rx="3" fill="#9BE9A8" style="animation-delay:0.88s"/>
+<rect class="str-sq" x="911" y="150" width="13" height="13" rx="3" fill="#9BE9A8" style="animation-delay:0.88s"/>
     <text x="44" y="230" font-size="11.5" class="text-sec">Less</text>
     <rect x="90" y="220" width="12" height="12" rx="3" fill="#EBEDF0"/><rect x="106" y="220" width="12" height="12" rx="3" fill="#9BE9A8"/><rect x="122" y="220" width="12" height="12" rx="3" fill="#40C463"/><rect x="138" y="220" width="12" height="12" rx="3" fill="#30A14E"/><rect x="154" y="220" width="12" height="12" rx="3" fill="#216E39"/>
     <text x="176" y="230" font-size="11.5" class="text-sec">More</text>
@@ -421,11 +422,11 @@
     <line x1="932" y1="76" x2="932" y2="252" stroke="#D0E4D6" stroke-width="1"/>
 
     <text x="954" y="98" font-size="12" font-weight="400" class="text-sec">TOTAL CONTRIBUTIONS</text>
-    <text x="954" y="128" font-size="26" font-weight="700" class="text-main">51</text>
+    <text x="954" y="128" font-size="26" font-weight="700" class="text-main">53</text>
 
     <text x="954" y="164" font-size="12" font-weight="400" class="text-sec">CURRENT STREAK</text>
-    <text x="954" y="190" font-size="22" font-weight="700" class="text-acc">1d</text>
-    <text x="1020" y="188" font-size="12" font-weight="400" class="text-sec">Dec 23 – Dec 23</text>
+    <text x="954" y="190" font-size="22" font-weight="700" class="text-acc">2d</text>
+    <text x="1020" y="188" font-size="12" font-weight="400" class="text-sec">Dec 23 – Dec 24</text>
 
     <text x="954" y="226" font-size="12" font-weight="400" class="text-sec">LONGEST STREAK</text>
     <text x="954" y="252" font-size="22" font-weight="700" class="text-main">2d</text>
