@@ -416,6 +416,7 @@
 <rect class="str-sq" x="911" y="133" width="13" height="13" rx="3" fill="#0E4429" style="animation-delay:0.88s"/>
 <rect class="str-sq" x="911" y="150" width="13" height="13" rx="3" fill="#0E4429" style="animation-delay:0.88s"/>
 <rect class="str-sq" x="911" y="167" width="13" height="13" rx="3" fill="#161B22" style="animation-delay:0.88s"/>
+<rect class="str-sq" x="911" y="184" width="13" height="13" rx="3" fill="#161B22" style="animation-delay:0.88s"/>
     <text x="44" y="230" font-size="11.5" class="text-sec">Less</text>
     <rect x="90" y="220" width="12" height="12" rx="3" fill="#161B22"/><rect x="106" y="220" width="12" height="12" rx="3" fill="#0E4429"/><rect x="122" y="220" width="12" height="12" rx="3" fill="#006D32"/><rect x="138" y="220" width="12" height="12" rx="3" fill="#26A641"/><rect x="154" y="220" width="12" height="12" rx="3" fill="#39D353"/>
     <text x="176" y="230" font-size="11.5" class="text-sec">More</text>
@@ -426,8 +427,8 @@
     <text x="954" y="128" font-size="26" font-weight="700" class="text-main">53</text>
 
     <text x="954" y="164" font-size="12" font-weight="400" class="text-sec">CURRENT STREAK</text>
-    <text x="954" y="190" font-size="22" font-weight="700" class="text-acc">2d</text>
-    <text x="1020" y="188" font-size="12" font-weight="400" class="text-sec">Dec 23 – Dec 24</text>
+    <text x="954" y="190" font-size="22" font-weight="700" class="text-acc">0d</text>
+    <text x="1020" y="188" font-size="12" font-weight="400" class="text-sec">Rest day</text>
 
     <text x="954" y="226" font-size="12" font-weight="400" class="text-sec">LONGEST STREAK</text>
     <text x="954" y="252" font-size="22" font-weight="700" class="text-main">2d</text>
